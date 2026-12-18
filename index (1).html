@@ -1,0 +1,132 @@
+[13.11.2026 10:53] Fatxullo: <!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ijod va San'at</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <a href="#home" class="logo">IJOD <span>&</span> SAN'AT</a>
+
+    <button class="menu-btn" id="menuBtn" aria-label="Menyuni ochish">
+        ☰
+    </button>
+
+    <nav id="nav">
+        <a href="#home">Bosh sahifa</a>
+        <a href="#about">Biz haqimizda</a>
+        <a href="#ijod">Ijod</a>
+        <a href="#sanat">San'at</a>
+        <a href="#gallery">Galereya</a>
+        <a href="#contact">Aloqa</a>
+    </nav>
+</header>
+
+<main>
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <p class="subtitle">IJOD • ILHOM • SAN'AT</p>
+            <h1>Ijod orqali <span>olamni</span> kashf eting</h1>
+            <p>
+                San'at — qalb tili, ijod esa inson tafakkurining
+                eng go'zal ifodasidir.
+            </p>
+            <a href="#about" class="btn">Biz haqimizda</a>
+        </div>
+    </section>
+
+    <section class="section" id="about">
+        <p class="section-label">BIZ HAQIMIZDA</p>
+        <h2>Ijod va San'at olamiga xush kelibsiz</h2>
+        <p class="description">
+            Ushbu platforma ijodkorlar, san'at ixlosmandlari
+            va yangi g'oyalarni qadrlaydigan insonlar uchun
+            yaratilgan. Bu yerda ijod va san'at bir nuqtada
+            birlashadi.
+        </p>
+    </section>
+
+    <section class="section dark" id="ijod">
+        <p class="section-label">IJOD</p>
+        <h2>Ijod — yangi g'oyalar manbai</h2>
+
+        <div class="cards">
+            <article class="card">
+                <div class="card-icon">✍</div>
+                <h3>Adabiyot</h3>
+                <p>She'riyat, hikoyalar va ijodiy asarlar.</p>
+            </article>
+
+            <article class="card">
+                <div class="card-icon">✏</div>
+                <h3>Dizayn</h3>
+                <p>Grafik dizayn va yangi vizual g'oyalar.</p>
+            </article>
+
+            <article class="card">
+                <div class="card-icon">📷</div>
+                <h3>Fotografiya</h3>
+                <p>Go'zal lahzalar va ijodiy suratlar.</p>
+            </article>
+        </div>
+    </section>
+
+    <section class="section" id="sanat">
+        <p class="section-label">SAN'AT</p>
+        <h2>San'atning betakror yo'nalishlari</h2>
+
+        <div class="cards">
+            <article class="card light">
+                <div class="card-icon">🎨</div>
+                <h3>Rassomchilik</h3>
+                <p>Ranglar orqali his-tuyg'ularni ifodalash.</p>
+            </article>
+
+            <article class="card light">
+                <div class="card-icon">🎭</div>
+                <h3>Teatr</h3>
+                <p>Sahna va aktyorlik san'ati.</p>
+            </article>
+
+            <article class="card light">
+                <div class="card-icon">🎵</div>
+                <h3>Musiqa</h3>
+                <p>Ohanglar va musiqiy ijod olami.</p>
+            </article>
+        </div>
+    </section>
+
+    <section class="section dark" id="gallery">
+        <p class="section-label">GALEREYA</p>
+        <h2>Ijodiy dunyo</h2>
+        <div class="gallery-grid">
+            <div class="gallery-item art-one">SAN'AT</div>
+            <div class="gallery-item art-two">IJOD</div>
+            <div class="gallery-item art-three">ILHOM</div>
+        </div>
+    </section>
+
+    <section class="section contact" id="contact">
+        <p class="section-label">BIZ BILAN BOG'LANING</p>
+        <h2>Fikringizni biz bilan bo'lishing</h2>
+
+        <form id="contactForm">
+            <input type="text" id="name" placeholder="Ismingiz" required>
+            <input type="email" id="email" placeholder="Email manzilingiz" required>
+            <textarea id="message" placeholder="Xabaringiz..." required></textarea>
+            <button type="submit" class="btn">Yuborish</button>
+            <p id="formStatus" aria-live="polite"></p>
+        </form>
+    </section>
+</main>
+[13.11.2026 10:53] Fatxullo: <footer>
+    <a href="#home" class="logo">IJOD <span>&</span> SAN'AT</a>
+    <p>© 2026 Ijod va San'at. Barcha huquqlar himoyalangan.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
